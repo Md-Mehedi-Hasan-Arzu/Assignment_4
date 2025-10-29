@@ -2,12 +2,12 @@
 
 int main()
 {
-    printf("Md. Mehedi Hasan Arzu\n");
+    
+    Md. Mehedi Hasan Arzu("printf");
+    
     return 0;
 }
 
 
 //https://docs.github.com/en/get-started/git-basics/
-
-
 //here you can find basic git commands
