@@ -1,11 +1,10 @@
 #include <iostream>
 using namespace std;
 
-srtuct arzu
+struct arzu
 {
 
-  // is there any difference between struct and class?
-  // i dont think so!
+  // i think struct and class are same
 
 };
 
