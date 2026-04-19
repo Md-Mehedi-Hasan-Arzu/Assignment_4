@@ -23,4 +23,19 @@ int main()
             printf("%s Fail avg=%.2f\n", n[i], avg);
     }
     int max = 0, pos = 0;
+    for (i = 0; i < 3; i++)
+    {
+        s = 0;
+        for (j = 0; j < 3; j++)
+        {
+            s += a[i][j];
+        }
+        if (s > max)
+        {
+            max = s;
+            pos = i;
+        }
+    }
+    printf("Topper: %s with total %d\n", n[pos], max);
+    return 0;
 }
