@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-srtuct arzu
+struct arzu
 {
 
   // i think struct and class are same
